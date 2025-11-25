@@ -1,0 +1,21 @@
+body{       
+  
+}
+.background-color{
+    background-color: #21652c;
+    color:#ffffff;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+   
+}
+.background-color h3 , p {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.background-image{
+     background-image: url("./images/background-image-1.jpg");
+    width: 100%;
+}
